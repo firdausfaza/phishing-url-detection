@@ -1,0 +1,7 @@
+# data mentah dan hasil preprocessing (lihat README)
+data/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.zip
+.~*

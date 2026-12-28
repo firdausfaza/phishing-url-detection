@@ -1,0 +1,15 @@
+URL: hxxp://192[.]168[.]10[.]5/bca-login/verify.php
+Fakta awal: uses_ip(url_1), no_https(url_1), bait_keyword(url_1)
+Langkah 1: Karena ada fakta uses_ip(url_1), maka dari aturan R1 diperoleh: disguise(url_1)
+Langkah 2: Karena ada fakta bait_keyword(url_1) dan no_https(url_1), maka dari aturan R9 diperoleh: lure(url_1)
+Langkah 3: Karena ada fakta disguise(url_1) dan lure(url_1), maka dari aturan R11 diperoleh: phishing(url_1)
+Langkah 4: Karena ada fakta disguise(url_1), maka dari aturan R14 diperoleh: suspicious(url_1)
+Kesimpulan: PHISHING
+(Pengecekan pytholog: PHISHING)
+
+URL: hxxps://bit[.]ly/3xYzabc
+Fakta awal: url_shortener(url_1)
+Langkah 1: Karena ada fakta url_shortener(url_1), maka dari aturan R4 diperoleh: disguise(url_1)
+Langkah 2: Karena ada fakta disguise(url_1), maka dari aturan R14 diperoleh: suspicious(url_1)
+Kesimpulan: SUSPICIOUS
+(Pengecekan pytholog: SUSPICIOUS)

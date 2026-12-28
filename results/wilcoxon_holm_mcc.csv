@@ -1,0 +1,8 @@
+vs,menang_dari_10_fold,selisih_mcc,p_wilcoxon,p_holm,signifikan
+Naive Bayes,10,0.2407,0.00195,0.01367,True
+KNN (k=15),10,0.0206,0.00195,0.01367,True
+Logistic Regression,10,0.06509,0.00195,0.01367,True
+Decision Tree,10,0.03841,0.00195,0.01367,True
+Random Forest,10,0.00748,0.00195,0.01367,True
+Extra Trees,10,0.01092,0.00195,0.01367,True
+HistGradientBoosting,10,0.00842,0.00195,0.01367,True

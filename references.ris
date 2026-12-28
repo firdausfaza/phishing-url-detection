@@ -1,0 +1,321 @@
+TY  - JOUR
+AU  - Mohammad, Rami M.
+AU  - Thabtah, Fadi
+AU  - McCluskey, Lee
+TI  - Predicting phishing websites based on self-structuring neural network
+T2  - Neural Computing and Applications
+PY  - 2014
+VL  - 25
+DO  - 10.1007/s00521-013-1490-z
+UR  - https://doi.org/10.1007/s00521-013-1490-z
+SP  - 443
+EP  - 458
+ER  - 
+
+TY  - JOUR
+AU  - Mohammad, Rami M.
+AU  - Thabtah, Fadi
+AU  - McCluskey, Lee
+TI  - Intelligent rule‐based phishing websites classification
+T2  - IET Information Security
+PY  - 2014
+VL  - 8
+DO  - 10.1049/iet-ifs.2013.0202
+UR  - https://doi.org/10.1049/iet-ifs.2013.0202
+SP  - 153
+EP  - 160
+ER  - 
+
+TY  - CPAPER
+AU  - Garera, Sujata
+AU  - Provos, Niels
+AU  - Chew, Monica
+AU  - Rubin, Aviel D.
+TI  - A framework for detection and measurement of phishing attacks
+T2  - Proceedings of the 2007 ACM workshop on Recurring malcode
+PY  - 2007
+DO  - 10.1145/1314389.1314391
+UR  - https://doi.org/10.1145/1314389.1314391
+SP  - 1
+EP  - 8
+ER  - 
+
+TY  - CPAPER
+AU  - Ma, Justin
+AU  - Saul, Lawrence K.
+AU  - Savage, Stefan
+AU  - Voelker, Geoffrey M.
+TI  - Beyond blacklists
+T2  - Proceedings of the 15th ACM SIGKDD international conference on Knowledge discovery and data mining
+PY  - 2009
+DO  - 10.1145/1557019.1557153
+UR  - https://doi.org/10.1145/1557019.1557153
+SP  - 1245
+EP  - 1254
+ER  - 
+
+TY  - JOUR
+AU  - Sahingoz, Ozgur Koray
+AU  - BUBEr, Ebubekir
+AU  - Kugu, Emin
+TI  - DEPHIDES: Deep Learning Based Phishing Detection System
+T2  - IEEE Access
+PY  - 2024
+VL  - 12
+DO  - 10.1109/ACCESS.2024.3352629
+UR  - https://doi.org/10.1109/ACCESS.2024.3352629
+SP  - 8052
+EP  - 8070
+ER  - 
+
+TY  - JOUR
+AU  - Sahingoz, Ozgur Koray
+AU  - Buber, Ebubekir
+AU  - Demir, Onder
+AU  - Diri, Banu
+TI  - Machine learning based phishing detection from URLs
+T2  - Expert Systems with Applications
+PY  - 2019
+VL  - 117
+DO  - 10.1016/j.eswa.2018.09.029
+UR  - https://doi.org/10.1016/j.eswa.2018.09.029
+SP  - 345
+EP  - 357
+ER  - 
+
+TY  - JOUR
+AU  - Yang, Rundong
+AU  - Zheng, Kangfeng
+AU  - Wu, Bin
+AU  - Wu, Chunhua
+AU  - Wang, Xiujuan
+TI  - Phishing Website Detection Based on Deep Convolutional Neural Network and Random Forest Ensemble Learning
+T2  - Sensors
+PY  - 2021
+VL  - 21
+DO  - 10.3390/s21248281
+UR  - https://doi.org/10.3390/s21248281
+SP  - 8281
+ER  - 
+
+TY  - JOUR
+AU  - Ahmed, S. M. Nihal
+AU  - Khan, Afrim Hossen
+AU  - Rashid, Md. Mazbaur
+TI  - Explainable Gradient Boosting for Transparent Phishing URL Detection: A Cross-Dataset, Statistically Validated SHAP Analysis of XGBoost, LightGBM, and CatBoost
+T2  - Journal of Cyber Security
+PY  - 2026
+VL  - 8
+DO  - 10.32604/jcs.2026.089357
+UR  - https://doi.org/10.32604/jcs.2026.089357
+SP  - 667
+EP  - 703
+ER  - 
+
+TY  - JOUR
+AU  - Chicco, Davide
+AU  - Jurman, Giuseppe
+TI  - The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation
+T2  - BMC Genomics
+PY  - 2020
+VL  - 21
+DO  - 10.1186/s12864-019-6413-7
+UR  - https://doi.org/10.1186/s12864-019-6413-7
+ER  - 
+
+TY  - JOUR
+AU  - Saito, Takaya
+AU  - Rehmsmeier, Marc
+TI  - The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets
+T2  - PLOS ONE
+PY  - 2015
+VL  - 10
+DO  - 10.1371/journal.pone.0118432
+UR  - https://doi.org/10.1371/journal.pone.0118432
+SP  - e0118432
+ER  - 
+
+TY  - JOUR
+AU  - Sokolova, Marina
+AU  - Lapalme, Guy
+TI  - A systematic analysis of performance measures for classification tasks
+T2  - Information Processing & Management
+PY  - 2009
+VL  - 45
+DO  - 10.1016/j.ipm.2009.03.002
+UR  - https://doi.org/10.1016/j.ipm.2009.03.002
+SP  - 427
+EP  - 437
+ER  - 
+
+TY  - CPAPER
+AU  - Chen, Tianqi
+AU  - Guestrin, Carlos
+TI  - XGBoost
+T2  - Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining
+PY  - 2016
+DO  - 10.1145/2939672.2939785
+UR  - https://doi.org/10.1145/2939672.2939785
+SP  - 785
+EP  - 794
+ER  - 
+
+TY  - JOUR
+AU  - Shwartz-Ziv, Ravid
+AU  - Armon, Amitai
+TI  - Tabular data: Deep learning is not all you need
+T2  - Information Fusion
+PY  - 2022
+VL  - 81
+DO  - 10.1016/j.inffus.2021.11.011
+UR  - https://doi.org/10.1016/j.inffus.2021.11.011
+SP  - 84
+EP  - 90
+ER  - 
+
+TY  - JOUR
+AU  - Lundberg, Scott M.
+AU  - Erion, Gabriel
+AU  - Chen, Hugh
+AU  - DeGrave, Alex
+AU  - Prutkin, Jordan M.
+AU  - Nair, Bala
+AU  - Katz, Ronit
+AU  - Himmelfarb, Jonathan
+AU  - Bansal, Nisha
+AU  - Lee, Su-In
+TI  - From local explanations to global understanding with explainable AI for trees
+T2  - Nature Machine Intelligence
+PY  - 2020
+VL  - 2
+DO  - 10.1038/s42256-019-0138-9
+UR  - https://doi.org/10.1038/s42256-019-0138-9
+SP  - 56
+EP  - 67
+ER  - 
+
+TY  - JOUR
+AU  - Breiman, Leo
+TI  - Random Forests
+T2  - Machine Learning
+PY  - 2001
+VL  - 45
+DO  - 10.1023/A:1010933404324
+UR  - https://doi.org/10.1023/A:1010933404324
+SP  - 5
+EP  - 32
+ER  - 
+
+TY  - JOUR
+AU  - Geurts, Pierre
+AU  - Ernst, Damien
+AU  - Wehenkel, Louis
+TI  - Extremely randomized trees
+T2  - Machine Learning
+PY  - 2006
+VL  - 63
+DO  - 10.1007/s10994-006-6226-1
+UR  - https://doi.org/10.1007/s10994-006-6226-1
+SP  - 3
+EP  - 42
+ER  - 
+
+TY  - CPAPER
+AU  - Grinsztajn, Leo
+AU  - Oyallon, Edouard
+AU  - Varoquaux, Gael
+TI  - Why Do Tree-Based Models Still Outperform Deep Learning on Typical Tabular Data?
+T2  - Advances in Neural Information Processing Systems 35 (Datasets and Benchmarks Track)
+PY  - 2022
+DO  - 10.52202/068431-0037
+UR  - https://doi.org/10.52202/068431-0037
+SP  - 507
+EP  - 520
+ER  - 
+
+TY  - CPAPER
+AU  - Mohammad, Rami M.
+AU  - Thabtah, Fadi
+AU  - McCluskey, Lee
+TI  - An assessment of features related to phishing websites using an automated technique
+T2  - 2012 International Conference for Internet Technology and Secured Transactions (ICITST)
+PY  - 2012
+UR  - https://www.semanticscholar.org/paper/An-assessment-of-features-related-to-phishing-using-Mohammad-Thabtah/0c0ff58063f4e078714ea74f112bc709ba9fed06
+N1  - No DOI; existence confirmed via the UCI dataset record (intro_paper)
+ER  - 
+
+TY  - ELEC
+AU  - Mohammad, Rami
+AU  - McCluskey, Lee
+TI  - Phishing Websites [Dataset] and Phishing Websites Features documentation
+T2  - UCI Machine Learning Repository
+PY  - 2012
+DO  - 10.24432/C51W2X
+UR  - https://doi.org/10.24432/C51W2X
+ER  - 
+
+TY  - JOUR
+AU  - Linh, Dam Minh
+AU  - Hung, Tran Cong
+TI  - A feature-engineered dataset of benign and phishing URLs for machine learning and large language models evaluation
+T2  - Data in Brief
+PY  - 2025
+VL  - 63
+DO  - 10.1016/j.dib.2025.112162
+UR  - https://doi.org/10.1016/j.dib.2025.112162
+SP  - 112162
+ER  - 
+
+TY  - JOUR
+AU  - Demšar, Janez
+TI  - Statistical comparisons of classifiers over multiple data sets
+T2  - Journal of Machine Learning Research
+PY  - 2006
+VL  - 7
+UR  - https://jmlr.org/papers/v7/demsar06a.html
+SP  - 1
+EP  - 30
+ER  - 
+
+TY  - CPAPER
+AU  - Lundberg, Scott M.
+AU  - Lee, Su-In
+TI  - A unified approach to interpreting model predictions
+T2  - Advances in Neural Information Processing Systems 30
+PY  - 2017
+UR  - https://arxiv.org/abs/1705.07874
+ER  - 
+
+TY  - BOOK
+AU  - Russell, Stuart
+AU  - Norvig, Peter
+TI  - Artificial Intelligence: A Modern Approach, 4th ed.
+T2  - Pearson
+PY  - 2020
+UR  - https://openlibrary.org/isbn/9780134610993
+N1  - ISBN 978-0134610993; confirmed in Open Library
+ER  - 
+
+TY  - ELEC
+AU  - Krebs, Brian
+TI  - Why phishers love new TLDs like .shop, .top and .xyz
+T2  - Krebs on Security
+PY  - 2024
+UR  - https://krebsonsecurity.com/2024/12/why-phishers-love-new-tlds-like-shop-top-and-xyz/
+ER  - 
+
+TY  - RPRT
+AU  - Interisle Consulting Group
+TI  - Phishing Landscape 2025: A Study of the Scope and Distribution of Phishing
+T2  - Interisle Consulting Group
+PY  - 2025
+UR  - https://interisle.net/PhishingLandscape2025
+ER  - 
+
+TY  - ELEC
+AU  - CISA
+TI  - National Cybersecurity Awareness Month: Phishing (fact sheet)
+T2  - Cybersecurity and Infrastructure Security Agency
+PY  - 2020
+UR  - https://www.cisa.gov/sites/default/files/publications/NCSAM_Phishing_2020.pdf
+ER  - 
