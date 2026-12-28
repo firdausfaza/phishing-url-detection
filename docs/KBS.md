@@ -100,13 +100,13 @@ Fakta biner baru:
 | `uses_https` | `no_https <= 0.5` |
 | `high_host_entropy_4_0051` | `host_entropy > 4.0051` |
 
-| No | Aturan (Prolog) | Tingkat phishing di daun | Dukungan (URL) | Sumber |
-|---|---|---|---|---|
-| R17 | `phishing(X) :- no_https(X), no_bait_keyword(X), few_special_chars(X), high_host_entropy(X)` | 0.9042 | 46257 | diekstrak dari model XGBoost |
-| R18 | `phishing(X) :- no_https(X), bait_keyword(X)` | 0.9962 | 44444 | diekstrak dari model XGBoost |
-| R19 | `suspicious(X) :- no_https(X), no_bait_keyword(X), few_special_chars(X), low_host_entropy(X)` | 0.5381 | 21550 | diekstrak dari model XGBoost |
-| R20 | `phishing(X) :- no_https(X), no_bait_keyword(X), many_special_chars(X), long_host(X)` | 0.8218 | 6444 | diekstrak dari model XGBoost |
-| R21 | `suspicious(X) :- uses_https(X), high_host_entropy_4_0051(X)` | 0.6920 | 565 | diekstrak dari model XGBoost |
+| No | Aturan (Prolog) | Phishing menurut prediksi XGBoost | Phishing menurut label asli | Dukungan (URL) | Sumber |
+|---|---|---|---|---|---|
+| R17 | `phishing(X) :- no_https(X), no_bait_keyword(X), few_special_chars(X), high_host_entropy(X)` | 0.9042 | 0.7999 | 46257 | diekstrak dari model XGBoost |
+| R18 | `phishing(X) :- no_https(X), bait_keyword(X)` | 0.9962 | 0.9844 | 44444 | diekstrak dari model XGBoost |
+| R19 | `suspicious(X) :- no_https(X), no_bait_keyword(X), few_special_chars(X), low_host_entropy(X)` | 0.5381 | 0.5524 | 21550 | diekstrak dari model XGBoost |
+| R20 | `phishing(X) :- no_https(X), no_bait_keyword(X), many_special_chars(X), long_host(X)` | 0.8218 | 0.8158 | 6444 | diekstrak dari model XGBoost |
+| R21 | `suspicious(X) :- uses_https(X), high_host_entropy_4_0051(X)` | 0.6920 | 0.6903 | 565 | diekstrak dari model XGBoost |
 
 Evaluasi 10-fold StratifiedGroupKFold (fold yang sama dengan model ML):
 
