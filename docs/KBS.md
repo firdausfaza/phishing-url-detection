@@ -112,15 +112,11 @@ Evaluasi 10-fold StratifiedGroupKFold (fold yang sama dengan model ML):
 
 | Sistem | Accuracy | Precision | Recall |
 |---|---|---|---|
+| KBS v1 (16 aturan pakar) | 0.6971 | 0.9753 | 0.3282 |
+| KBS v2 (pakar + aturan XGBoost) | 0.8577 | 0.8832 | 0.7843 |
 | XGBoost | 0.9221 | 0.9051 | 0.9218 |
-| KBS v1 PHISHING | 0.6971 | 0.9753 | 0.3282 |
-| KBS v1 PHISHING+SUSPICIOUS | 0.7777 | 0.8154 | 0.6474 |
-| KBS v2 (fixed) PHISHING | 0.8583 | 0.8825 | 0.7865 |
-| KBS v2 (fixed) PHISHING+SUSPICIOUS | 0.8425 | 0.7548 | 0.9573 |
-| KBS v2 (per-fold) PHISHING | 0.8577 | 0.8832 | 0.7843 |
-| KBS v2 (per-fold) PHISHING+SUSPICIOUS | 0.8423 | 0.7548 | 0.9569 |
 
-*KBS v2 (fixed)* memakai aturan yang diekstrak dari seluruh sampel, jadi angkanya sedikit optimistis. *KBS v2 (per-fold)* mengekstrak ulang aturan dari data latih setiap fold, sehingga angkanya tidak dipengaruhi data uji.
+Untuk KBS, hanya keputusan PHISHING yang dihitung positif. Aturan KBS v2 diekstrak ulang dari data latih setiap fold, sehingga angkanya tidak dipengaruhi data uji.
 
 ## 7. Validasi pakar (diisi manual oleh kelompok)
 
