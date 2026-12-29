@@ -26,8 +26,8 @@ Dataset utama adalah DEPHIDES small_dataset (Sahingoz, Buber, dan Kuğu 2024), s
 Evaluasi memakai 10-fold StratifiedGroupKFold dengan grup per domain, supaya URL dari domain yang sama tidak muncul di data latih dan data uji sekaligus.
 
 - XGBoost terbaik dengan akurasi 92,21%, presisi 90,51%, dan recall 92,18%. Akurasinya tertinggi di semua fold, walaupun selisihnya dengan Random Forest kecil (0,37 poin persen).
-- KBS v1 (16 aturan pakar) mendapat akurasi 77,77% dan recall 64,74%, dengan PHISHING dan SUSPICIOUS dihitung positif. Kalau hanya PHISHING yang dihitung positif, akurasinya 69,71% dan recall 32,82%.
-- KBS v2 (aturan pakar + 5 aturan yang diekstrak dari XGBoost) naik menjadi akurasi 85,77% dan recall 78,43%, dengan hanya PHISHING dihitung positif dan aturan diekstrak ulang di setiap fold.
+- KBS v1 (16 aturan pakar) mendapat akurasi 69,71%, presisi 97,53%, dan recall 32,82%.
+- KBS v2 (aturan pakar + 5 aturan yang diekstrak dari XGBoost) naik menjadi akurasi 85,77% dan recall 78,43%, dengan presisi 88,32%. Untuk KBS, hanya keputusan PHISHING yang dihitung positif.
 
 Detailnya ada di `phishing_url_detection.ipynb` dan `docs/KBS.md`.
 
