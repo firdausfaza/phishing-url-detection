@@ -165,8 +165,8 @@ with st.sidebar:
         }).round(4))
 
         st.markdown(
-            f"**Kenapa {bundle['name']}?** MCC CV tertinggi dan unggul signifikan atas 7 model lain "
-            "(Wilcoxon + koreksi Holm), dan literatur menunjukkan gradient boosting unggul di data tabular. "
+            f"**Kenapa {bundle['name']}?** Akurasi CV tertinggi dari 8 model, dengan presisi dan recall "
+            "di atas 90%, dan literatur menunjukkan gradient boosting unggul di data tabular. "
             "Catatan: angka ini berasal dari DEPHIDES, performa di data lain bisa lebih rendah; "
             "detailnya ada di bagian Limitation `phishing_url_detection.ipynb`.")
     else:

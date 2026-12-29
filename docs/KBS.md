@@ -110,15 +110,15 @@ Fakta biner baru:
 
 Evaluasi 10-fold StratifiedGroupKFold (fold yang sama dengan model ML):
 
-| Sistem | Accuracy | F1 | MCC | FPR | PR-AUC |
-|---|---|---|---|---|---|
-| XGBoost | 0.9221 | 0.9133 | 0.8428 ± 0.0054 | 0.0777 | 0.9747 |
-| KBS v1 PHISHING | 0.6971 | 0.4910 | 0.4477 ± 0.0119 | 0.0067 | 0.7375 |
-| KBS v1 PHISHING+SUSPICIOUS | 0.7777 | 0.7217 | 0.5508 ± 0.0145 | 0.1176 | 0.7375 |
-| KBS v2 (fixed) PHISHING | 0.8583 | 0.8317 | 0.7136 ± 0.0096 | 0.0841 | 0.8421 |
-| KBS v2 (fixed) PHISHING+SUSPICIOUS | 0.8425 | 0.8441 | 0.7094 ± 0.0076 | 0.2497 | 0.8421 |
-| KBS v2 (per-fold) PHISHING | 0.8577 | 0.8308 | 0.7126 ± 0.0100 | 0.0833 | 0.8422 |
-| KBS v2 (per-fold) PHISHING+SUSPICIOUS | 0.8423 | 0.8439 | 0.7090 ± 0.0079 | 0.2497 | 0.8422 |
+| Sistem | Accuracy | Precision | Recall |
+|---|---|---|---|
+| XGBoost | 0.9221 | 0.9051 | 0.9218 |
+| KBS v1 PHISHING | 0.6971 | 0.9753 | 0.3282 |
+| KBS v1 PHISHING+SUSPICIOUS | 0.7777 | 0.8154 | 0.6474 |
+| KBS v2 (fixed) PHISHING | 0.8583 | 0.8825 | 0.7865 |
+| KBS v2 (fixed) PHISHING+SUSPICIOUS | 0.8425 | 0.7548 | 0.9573 |
+| KBS v2 (per-fold) PHISHING | 0.8577 | 0.8832 | 0.7843 |
+| KBS v2 (per-fold) PHISHING+SUSPICIOUS | 0.8423 | 0.7548 | 0.9569 |
 
 *KBS v2 (fixed)* memakai aturan yang diekstrak dari seluruh sampel, jadi angkanya sedikit optimistis. *KBS v2 (per-fold)* mengekstrak ulang aturan dari data latih setiap fold, sehingga angkanya tidak dipengaruhi data uji.
 
