@@ -15,10 +15,7 @@ import pytholog as pl
 from features import extract, BINARY_FEATURES
 
 
-# =============================================================================
-# 1. KBS v1: 16 aturan pakar (sumber tiap aturan ada di docs/KBS.md)
-# =============================================================================
-
+# KBS v1: 16 aturan pakar (sumber tiap aturan ada di docs/KBS.md)
 RULES = [
     # --- lapis 2: fakta -> konsep ---
     "disguise(X) :- uses_ip(X)",                                         # R1
@@ -46,11 +43,8 @@ RULES = [
 CONCEPTS = ["disguise", "abnormal_structure", "lure"]
 
 
-# =============================================================================
-# 2. KBS v2: aturan pakar + 5 aturan hasil ekstraksi model XGBoost
+# KBS v2: aturan pakar + 5 aturan hasil ekstraksi model XGBoost
 #    (dibuat oleh phishing_url_detection.ipynb, yang juga mengecek aturan ini tidak berubah)
-# =============================================================================
-
 # ambang angka dari pohon surrogate dijadikan fakta biner baru:
 # nama fakta -> (fitur, operator, ambang)
 V2_FACTS = {
@@ -73,10 +67,7 @@ RULES_V2 = RULES + [
 ]
 
 
-# =============================================================================
-# 3. Fitur -> fakta
-# =============================================================================
-
+# Fitur -> fakta
 def derived_facts(features, fact_defs):
     """Fakta tambahan KBS v2, misalnya long_host kalau host_length > 25.5."""
     active = []
@@ -101,10 +92,7 @@ def facts_from_features(features, name="u", fact_defs=None):
     return [f"{fact}({name})" for fact in active]
 
 
-# =============================================================================
-# 4. Inferensi dengan pytholog
-# =============================================================================
-
+# Inferensi dengan pytholog
 _kb_counter = itertools.count()
 
 
@@ -142,11 +130,8 @@ def infer(url, rules=RULES):
     return infer_features(extract(url), rules)
 
 
-# =============================================================================
-# 5. Forward chaining: jejak penalaran langkah demi langkah
+# Forward chaining: jejak penalaran langkah demi langkah
 #    (aturannya sama dengan yang dipakai pytholog di atas)
-# =============================================================================
-
 def parse_rule(rule):
     """'head(X) :- a(X), b(X)'  ->  ('head', ['a', 'b'])"""
     head, body = rule.split(":-")
@@ -201,10 +186,7 @@ def trace_text(url, rules=RULES, name="url_1"):
     return "\n".join(lines)
 
 
-# =============================================================================
-# 6. Demo
-# =============================================================================
-
+# Demo
 if __name__ == "__main__":
     examples = [
         "https://www.tokopedia.com/",

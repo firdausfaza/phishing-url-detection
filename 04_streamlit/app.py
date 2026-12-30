@@ -22,10 +22,7 @@ from kbs_phishing import RULES, RULES_V2, V2_FACTS, CONCEPTS, infer_features, fo
 st.set_page_config(page_title="Deteksi Phishing URL", layout="wide")
 
 
-# =============================================================================
-# 1. Teks tampilan
-# =============================================================================
-
+# Teks tampilan
 FACT_TEXT = {
     "uses_ip":               "Alamat memakai IP, bukan nama domain",
     "has_at_symbol":         "Ada simbol '@' (bagian sebelum '@' diabaikan browser)",
@@ -69,10 +66,7 @@ EXAMPLES = {
 }
 
 
-# =============================================================================
-# 2. Fungsi bantu
-# =============================================================================
-
+# Fungsi bantu
 @st.cache_resource
 def load_bundle(path=ROOT / "models" / "best_model.joblib"):
     """Model ML terbaik beserta info pelatihannya; None kalau belum dilatih."""
@@ -145,10 +139,7 @@ def set_url(url):
     st.session_state.url = url
 
 
-# =============================================================================
-# 3. Sidebar: info model
-# =============================================================================
-
+# Sidebar: info model
 bundle = load_bundle()
 
 with st.sidebar:
@@ -176,10 +167,7 @@ with st.sidebar:
     st.caption(f"KBS v1: {len(RULES)} aturan pakar. KBS v2: + {n_ml_rules} aturan hasil ekstraksi model ML.")
 
 
-# =============================================================================
-# 4. Input URL
-# =============================================================================
-
+# Input URL
 st.title("Deteksi Phishing URL")
 st.caption("Knowledge-based system (pytholog) + machine learning, dilatih pada dataset DEPHIDES")
 
@@ -198,10 +186,7 @@ with tab_check:
         url = ""
 
 
-# =============================================================================
-# 5. Hasil: tiga keputusan + jejak penalaran
-# =============================================================================
-
+# Hasil: tiga keputusan + jejak penalaran
 with tab_check:
     if url:
         features = extract(url)
@@ -248,10 +233,7 @@ with tab_check:
             st.dataframe(pd.DataFrame([features]).T.rename(columns={0: "value"}))
 
 
-# =============================================================================
-# 6. Tab syarat KBS (tabel aturan dibuat dari RULES, jadi selalu sama dengan yang dijalankan)
-# =============================================================================
-
+# Tab syarat KBS (tabel aturan dibuat dari RULES, jadi selalu sama dengan yang dijalankan)
 with tab_rules:
     st.subheader("Kapan URL dicap PHISHING, SUSPICIOUS, atau LEGITIMATE?")
     st.markdown(

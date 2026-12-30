@@ -3,19 +3,11 @@
 Tugas mata kuliah Advanced Artificial Intelligence, Pascasarjana Universitas AMIKOM Yogyakarta.
 Dosen: Dr. Ir. Ferry Wahyu Wibowo, S.Si., M.Cs.
 
-Anggota kelompok: (isi nama dan NIM)
-
-## Outline
-1. Knowledge-Based System (KBS) <br>
-2. Data Preprocessing <br>
-3. Modeling dan Evaluasi <br>
-4. Aplikasi Streamlit <br>
-
 ## Latar Belakang
 
 Phishing masih jadi cara paling umum untuk mencuri data login, data rekening, dan kode OTP. Pelaku biasanya mengirim tautan lewat email, SMS, atau WhatsApp yang mengarah ke situs tiruan. Banyak ciri URL phishing yang sebenarnya bisa dikenali dari teks URL-nya saja, misalnya alamat berupa IP, simbol "@", subdomain berlapis, atau kata seperti "login" dan "verify" di situs tanpa HTTPS. Ciri-ciri ini sudah dirumuskan para peneliti sebagai aturan (Mohammad, Thabtah, dan McCluskey), sehingga cocok dijadikan knowledge-based system.
 
-Di project ini aturan pakar tersebut dibuat menjadi KBS dengan pytholog, lalu dibandingkan dengan 8 model machine learning. Model terbaik kemudian diterjemahkan balik menjadi aturan tambahan untuk KBS (KBS v2), sesuai poin 4 tugas.
+Di project ini aturan pakar tersebut dibuat menjadi KBS dengan pytholog, lalu dibandingkan dengan 8 model machine learning. Model terbaik kemudian diterjemahkan balik menjadi aturan tambahan untuk KBS (KBS v2).
 
 ## Dataset
 

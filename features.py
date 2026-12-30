@@ -14,10 +14,7 @@ from collections import Counter
 from urllib.parse import urlparse
 
 
-# =============================================================================
-# 1. Daftar pengetahuan (sumbernya ada di docs/KBS.md)
-# =============================================================================
-
+# Daftar pengetahuan (sumbernya ada di docs/KBS.md)
 # layanan pemendek URL
 SHORTENERS = {
     "bit.ly", "tinyurl.com", "goo.gl", "t.co", "s.id", "ow.ly", "is.gd",
@@ -44,10 +41,7 @@ COUNTRY_SLDS = {"co", "ac", "go", "or", "com", "net", "org", "gov", "edu", "sch"
 RE_IP = re.compile(r"\d{1,3}(\.\d{1,3}){3}")
 
 
-# =============================================================================
-# 2. Daftar fitur
-# =============================================================================
-
+# Daftar fitur
 # 11 fitur biner (0/1): dipakai model ML dan sekaligus menjadi fakta KBS
 BINARY_FEATURES = [
     "uses_ip",                # host berupa alamat IP
@@ -78,10 +72,7 @@ NUMERIC_FEATURES = [
 ML_FEATURES = BINARY_FEATURES + NUMERIC_FEATURES
 
 
-# =============================================================================
-# 3. Fungsi bantu
-# =============================================================================
-
+# Fungsi bantu
 def _parse(url):
     """Rapikan URL lalu pecah jadi bagian-bagiannya (skema, host, path, query).
 
@@ -138,10 +129,7 @@ def defang(url):
     return re.sub(r"^http", "hxxp", url, flags=re.I)
 
 
-# =============================================================================
-# 4. Ekstraksi fitur
-# =============================================================================
-
+# Ekstraksi fitur
 def extract(url):
     """Hitung 19 fitur untuk satu URL."""
     url, parts_of_url = _parse(url)
