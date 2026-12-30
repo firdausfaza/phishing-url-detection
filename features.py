@@ -132,8 +132,10 @@ def defang(url):
     Contoh: http://akun-bri.xyz/login -> hxxp://akun-bri[.]xyz/login
     Gunanya: pembaca tidak sengaja membuka situs phishing. Tidak dipakai untuk menghitung fitur."""
     url, parts_of_url = _parse(url)
-    host = parts_of_url.hostname or ""
-    return url.replace("http", "hxxp", 1).replace(host, host.replace(".", "[.]"), 1)
+    netloc = parts_of_url.netloc
+    user, at, hostport = netloc.rpartition("@")
+    url = url.replace(netloc, user + at + hostport.replace(".", "[.]"), 1)
+    return re.sub(r"^http", "hxxp", url, flags=re.I)
 
 
 # =============================================================================

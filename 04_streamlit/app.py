@@ -191,6 +191,11 @@ with tab_check:
         col.button(label, on_click=set_url, args=(example_url,), use_container_width=True)
 
     url = st.text_input("Tempel URL yang ingin dicek", key="url", placeholder="https://contoh.com/login").strip()
+    try:
+        extract(url)
+    except ValueError:
+        st.error("Format URL tidak valid.")
+        url = ""
 
 
 # =============================================================================
